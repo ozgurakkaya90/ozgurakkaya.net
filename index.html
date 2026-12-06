@@ -9,7 +9,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:title" content="Özgür Akkaya — Yazılar ve Projeler" />
-  <meta property="og:description" content="İç denetim, çalışma hayatı ve yapay zeka üzerine yazılar; TeklifGönder, RedZone ve Buck projeleri." />
+  <meta property="og:description" content="İç denetim, çalışma hayatı ve yapay zeka üzerine yazılar; Kokpit, TeklifGönder, RedZone ve Buck projeleri." />
   <meta property="og:url" content="https://www.ozgurakkaya.net/" />
   <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="css/style.css" />
@@ -27,6 +27,7 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">Hakkımda</a></li>
       <li><a href="#projects">Projeler</a></li>
+      <li><a href="#references">Referanslar</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="#contact" class="nav-cta">İletişim</a></li>
     </ul>
@@ -176,6 +177,33 @@
       </div>
     </div>
 
+    <article id="kokpit" class="project-card teklif-card" aria-labelledby="kokpit-title">
+      <div class="teklif-card-visual" aria-hidden="true">
+        <svg viewBox="0 0 88 104" fill="none">
+          <rect x="8" y="22" width="72" height="60" rx="7" stroke="currentColor" stroke-width="2" />
+          <path d="M8 37h72M21 67l12-12 12 6 11-13m8 21v-9m7 9V51" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Kokpit</span>
+      </div>
+      <div class="project-info">
+        <h3 id="kokpit-title">Kokpit</h3>
+        <p>
+          Üretim şirketleri için geliştirdiğim yönetim paneli. ERP verilerini bir araya getirerek
+          stok, sipariş ve nakit durumunu tek yerde gösteriyor. Batel uygulamasında,
+          bir ürünün bugün yeniden üretilse ne kadara mal olacağını hesaplayıp
+          satış fiyatıyla karşılaştırıyor.
+        </p>
+        <div class="project-tags">
+          <span class="tag">ERP Entegrasyonu</span>
+          <span class="tag">Maliyet Analizi</span>
+          <span class="tag">Yönetim Paneli</span>
+        </div>
+        <div class="project-links">
+          <a href="#batel" class="project-link">Batel referansı →</a>
+        </div>
+      </div>
+    </article>
+
     <article class="project-card teklif-card" aria-labelledby="teklifgonder-title">
       <div class="teklif-card-visual" aria-hidden="true">
         <svg viewBox="0 0 88 104" fill="none">
@@ -246,6 +274,29 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- ===== REFERENCES ===== -->
+<section id="references">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="section-label">// iş birlikleri</p>
+        <h2>Referanslar</h2>
+      </div>
+    </div>
+
+    <article id="batel" class="project-card" aria-labelledby="batel-title">
+      <div class="project-info">
+        <h3 id="batel-title">Batel Elektromekanik</h3>
+        <p>Batel için ERP verilerinden yönetim raporları ve ürün bazında maliyet analizi sunan Kokpit’i geliştirdim.</p>
+        <div class="project-links">
+          <a href="#kokpit" class="project-link">Kokpit projesi →</a>
+          <a href="https://batel.com.tr/" class="project-link">Batel’in web sitesi →</a>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
