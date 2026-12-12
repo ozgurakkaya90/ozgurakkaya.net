@@ -1,385 +1,203 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Özgür Akkaya, CPA — İç Denetim & Risk Yönetimi</title>
-  <meta name="description" content="Özgür Akkaya, CPA — Danışman. İç denetim, risk yönetimi ve veri analitiği alanındaki deneyimi, yazıları ve projeleri." />
-  <link rel="canonical" href="https://www.ozgurakkaya.net/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="tr_TR" />
-  <meta property="og:title" content="Özgür Akkaya — Yazılar ve Projeler" />
-  <meta property="og:description" content="İç denetim, çalışma hayatı ve yapay zeka üzerine yazılar; Kokpit, TeklifGönder ve RedZone projeleri." />
-  <meta property="og:url" content="https://www.ozgurakkaya.net/" />
-  <meta name="twitter:card" content="summary" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Özgür Akkaya | İç denetim, danışmanlık ve yazılım</title>
+  <meta name="description" content="Özgür Akkaya, SMMM. İç denetim ve danışmanlık tecrübem, geliştirdiğim Kokpit, TeklifGönder ve RedZone, bir de çalışma hayatı üzerine yazılarım.">
+  <link rel="canonical" href="https://www.ozgurakkaya.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Özgür Akkaya | İç denetim, danışmanlık ve yazılım">
+  <meta property="og:description" content="Özgür Akkaya, SMMM. İç denetim ve danışmanlık tecrübem, geliştirdiğim Kokpit, TeklifGönder ve RedZone, bir de çalışma hayatı üzerine yazılarım.">
+  <meta property="og:url" content="https://www.ozgurakkaya.net/">
+  <meta property="og:image" content="https://www.ozgurakkaya.net/img/avatar.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="icon" href="img/oa.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/news.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/defter.css">
+  <script src="js/defter.js" defer></script>
 </head>
-<body class="home-page">
-<a href="#main-content" class="skip-link">İçeriğe geç</a>
-
-<!-- ===== NAV ===== -->
+<body id="top">
+<a href="#main-content" class="skip">İçeriğe geç</a>
 <nav aria-label="Ana gezinme">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Özgür<span>.</span></a>
-    <button type="button" class="hamburger" id="hamburger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#about">Hakkımda</a></li>
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand" aria-label="Özgür Akkaya, ana sayfa"><svg viewBox="0 0 77 56" fill="none" aria-hidden="true" class="monogram">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3.75" d="M26 13C14 14 4 25 4 36c0 15 18 13 28-1C44 18 28 5 17 23M23 5l-2 3m12-5-2 3M25 48Q45 31 60 11c-1 10-11 38 2 34l10-5M29 37l37-8"/>
+    <path stroke-width="1.6" d="M10 53q31-8 58-4"/>
+  </g></svg></a>
+    <button type="button" id="menu" aria-controls="navLinks" aria-expanded="false">Menü <span aria-hidden="true">+</span></button>
+    <ul id="navLinks">
       <li><a href="#projects">Projeler</a></li>
       <li><a href="#references">Referanslar</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="#contact" class="nav-cta">İletişim</a></li>
+      <li><a href="blog.html">Yazılar</a></li>
+      <li><a href="#about">Hakkımda</a></li>
+      <li><a href="#contact" class="reach">İletişim <span aria-hidden="true">↗</span></a></li>
     </ul>
   </div>
 </nav>
-
 <main id="main-content" tabindex="-1">
-<!-- ===== HERO ===== -->
-<section class="hero">
-  <div class="container">
-    <h1>
-      Özgür Akkaya
-    </h1>
-
-    <p class="hero-sub">
-      Mülkiye'yi bitirdi, Temmuz 2026'dan beri danışman. Çoğunlukla huysuzlanır, bazen üretir bazen de yazar.
-    </p>
-
-    <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary">Projeleri gör</a>
-      <a href="#about" class="btn btn-outline">
-        Devamını oku
-      </a>
+<section class="intro wrap" aria-labelledby="name">
+  <div class="intro-copy">
+    <p class="kicker">İç denetim <span> / </span> Danışmanlık <span> / </span> SMMM</p>
+    <h1 id="name">Özgür <em>Akkaya</em></h1>
+    <p class="lede">Diplomat olmayı beklerken muhasebeci oldum.</p>
+    <p class="brief">Yıllarca iç denetim yaptım. Rapora “takip edilmeli” yazınca iş bitmiyor. Kim takip edecek, nereden bakacak? Bazen oturup o aracı da yapıyorum.</p>
+    <div class="actions">
+      <a class="action" href="#projects">Projelerime bak <span aria-hidden="true">↓</span></a>
+      <a class="link" href="blog.html">Yazılarımı oku <span aria-hidden="true">↗</span></a>
     </div>
   </div>
+  <figure class="portrait">
+    <div class="sheet"></div>
+    <div class="print"><div class="photo"><img src="img/avatar.png" width="800" height="800" alt="Özgür Akkaya" fetchpriority="high" /></div></div>
+    <svg class="postmark" viewBox="0 0 230 145" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <g transform="rotate(-13 70 70)">
+    <circle cx="70" cy="70" r="65"/><circle cx="70" cy="70" r="60" stroke-width="1"/><circle cx="70" cy="70" r="40"/>
+    <path id="stamp-top" d="M18 70a52 52 0 0 1 104 0" stroke="none"/>
+    <path id="stamp-bottom" d="M15 70a55 55 0 0 0 110 0" stroke="none"/>
+    <g stroke="none" fill="currentColor" font-family="sans-serif" font-size="14" font-weight="bold" letter-spacing="4" text-anchor="middle">
+      <text><textPath href="#stamp-top" startOffset="50%">İZMİR</textPath></text>
+      <text><textPath href="#stamp-bottom" startOffset="50%">TÜRKİYE</textPath></text>
+      <circle cx="20" cy="69" r="2.8"/><circle cx="120" cy="69" r="2.8"/>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <path d="M46 96h48M49 92h42M53 92V80l-3-4 7-6 6 6h15l5-6 7 6-3 4v12m-25-16V57l-3-4h22l-3 4v19M62 53v-9h16v9m-19-9 11-7 11 7m-11-7v-5M63 70h14M64 92V82q6-12 12 0v10M53 80h8m18 0h8M56 84v5m28-5v5M66 48h8"/>
+      <circle cx="70" cy="62" r="5.5"/><path d="M70 59v3l3 1M40 63q4-1 7 3 1-5 7-5m29-9q5-1 7 3 1-5 6-6"/>
+    </g>
+  </g>
+  <path d="M115 53c35 18 64-13 108 0M115 62c35 18 64-13 108 0M115 71c35 18 64-13 108 0M115 80c35 18 64-13 108 0M115 89c35 18 64-13 108 0"/>
+</svg>
+  </figure>
 </section>
-
-<!-- ===== ABOUT ===== -->
-<section id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-text">
-        <p class="section-label">// hakkımda</p>
-        <img src="img/avatar.png" alt="Özgür Akkaya" style="width:100px; height:100px; border-radius:50%; object-fit:cover; margin-bottom:20px; display:block;" />
-        <h2 style="margin-bottom:20px;">Özgür Akkaya</h2>
-        <p>
-          Cemal Süreya'nın öldüğü gün doğdum. Mülkiye'yi bitirdim. Diplomat olmayı beklerken
-          muhasebeci oldum. Ernst &amp; Young'da çalışmaya başladım, reel sektörde devam ettim.
-          Temmuz 2026'ya kadar Medical Point Hastaneler Grubu'nda çalıştım.
-          Temmuz 2026'dan bu yana danışman olarak çalışıyorum. Tüm bu süreçte hep Elif vardı.
-          Sonra bir de Bilbo eklendi.
-        </p>
-        <p style="margin-top:16px;">
-          Zaman zaman yazıyorum. Denetim mesleki literatürü hakkında değil, daha çok değişen
-          çalışma hayatı ve yapay zeka hakkında. Ama bu sözüme sadık kalacak değilim.
-        </p>
-        <div class="skill-list">
-          <span class="skill-tag">İç Denetim</span>
-          <span class="skill-tag">Risk Yönetimi</span>
-          <span class="skill-tag">Süreç Denetimi</span>
-          <span class="skill-tag">İç Kontrol</span>
-          <span class="skill-tag">Veri Analitiği</span>
-          <span class="skill-tag">Power BI</span>
-          <span class="skill-tag">Process Mining</span>
-          <span class="skill-tag">Celonis</span>
-          <span class="skill-tag">SAP</span>
-          <span class="skill-tag">SMMM</span>
-        </div>
-      </div>
-
-      <div class="about-right">
-        <p class="section-label">// deneyim</p>
-        <div class="timeline">
-          <div class="timeline-item">
-            <span class="timeline-year"><time datetime="2026-07">Temmuz 2026</time><br>– Günümüz</span>
-            <div class="timeline-content">
-              <strong>Danışman</strong>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year"><time datetime="2026">2026</time>–<br><time datetime="2026-07">Temmuz 2026</time></span>
-            <div class="timeline-content">
-              <strong>İç Denetim Müdürü</strong>
-              <span>Medical Point Hastaneler Grubu — İzmir</span>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2021–2026</span>
-            <div class="timeline-content">
-              <strong>Baş Denetçi</strong>
-              <span>Bakioğlu Holding — İzmir</span>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2020–2021</span>
-            <div class="timeline-content">
-              <strong>İç Denetim Yöneticisi</strong>
-              <span>Fersan / Develey Group — İzmir</span>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2017–2020</span>
-            <div class="timeline-content">
-              <strong>SMMM — Bağımsız Danışman</strong>
-              <span>SMMM Özgür Akkaya</span>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2014–2017</span>
-            <div class="timeline-content">
-              <strong>İç Denetçi</strong>
-              <span>Eti Gıda San. ve Tic. A.Ş. — Eskişehir</span>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2012–2014</span>
-            <div class="timeline-content">
-              <strong>Vergi Denetçisi</strong>
-              <span>Ernst &amp; Young — İstanbul</span>
-            </div>
-          </div>
-        </div>
-
-        <p class="section-label" style="margin-top:32px;">// eğitim</p>
-        <div class="timeline">
-          <div class="timeline-item">
-            <span class="timeline-year">2007–2012</span>
-            <div class="timeline-content">
-              <strong>Uluslararası İlişkiler</strong>
-              <span>Ankara Üniversitesi — SBF</span>
-            </div>
-          </div>
-        </div>
-
-        <p class="section-label" style="margin-top:32px;">// sertifikalar</p>
-        <div class="timeline">
-          <div class="timeline-item">
-            <span class="timeline-year">2016</span>
-            <div class="timeline-content">
-              <strong>SMMM Belgesi</strong>
-              <span>TURMOB — Serbest Muhasebeci Mali Müşavir</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PROJECTS ===== -->
-<section id="projects">
-  <div class="container">
-    <div class="section-header">
-      <div>
-        <p class="section-label">// araçlar</p>
-        <h2>Projeler</h2>
-      </div>
-    </div>
-
-    <article id="kokpit" class="project-card teklif-card" aria-labelledby="kokpit-title">
-      <div class="teklif-card-visual" aria-hidden="true">
-        <svg viewBox="0 0 88 104" fill="none">
-          <rect x="8" y="22" width="72" height="60" rx="7" stroke="currentColor" stroke-width="2" />
-          <path d="M8 37h72M21 67l12-12 12 6 11-13m8 21v-9m7 9V51" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<section id="projects" class="part wrap" aria-labelledby="work-title">
+  <h2 id="work-title">Projeler</h2>
+  <div class="projects">
+      <article class="project" id="kokpit" aria-labelledby="kokpit-title">
+        <svg viewBox="0 0 162 128" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g transform="translate(9 0)">
+  <path fill="#d8e1f7" d="m14 77 54-31 65 36-55 31z"/>
+  <path d="m14 77 54-31 65 36-55 31zM14 77v6l64 36 55-31v-6M78 113v6m11-12v6m-6-3v6M51 49V20h12l2 31m8-4V11h12l3 42M50 27h13m9-8h13"/>
+  <path fill="#fbf9f1" d="M21 73V46l20-12 13 8 10-6 14 9 8-5 34 20v21l-44 25z"/>
+  <path d="m21 46 14 9 7-5 12 8 10-5 12 8v45M35 55l19-13m-12 8 22-14m-10 22 24-13m-14 8 22-13M76 61l22-14M76 69l44-9M23 63l50 29M28 54v7l6 4v-7zm15 9v7l6 4v-7zm15 9v7l6 4v-7zM86 100V83l24-14v18m-24 0 24-14M86 92l24-14M86 97l24-14M93 26l16-9m-16 15 24-14"/>
+  <path stroke-dasharray="2 4" d="m2 83 69 40m17-4 49-29M14 28V6m-6 8h12"/>
+</g>
         </svg>
-        <span>Kokpit</span>
-      </div>
-      <div class="project-info">
         <h3 id="kokpit-title">Kokpit</h3>
-        <p>
-          Üretim şirketleri için geliştirdiğim yönetim paneli. ERP verilerini bir araya getirerek
-          stok, sipariş ve nakit durumunu tek yerde gösteriyor. Batel uygulamasında,
-          bir ürünün bugün yeniden üretilse ne kadara mal olacağını hesaplayıp
-          satış fiyatıyla karşılaştırıyor.
-        </p>
-        <div class="project-tags">
-          <span class="tag">ERP Entegrasyonu</span>
-          <span class="tag">Maliyet Analizi</span>
-          <span class="tag">Yönetim Paneli</span>
-        </div>
-        <div class="project-links">
-          <a href="#batel" class="project-link">Batel referansı →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project-card teklif-card" aria-labelledby="teklifgonder-title">
-      <div class="teklif-card-visual" aria-hidden="true">
-        <svg viewBox="0 0 88 104" fill="none">
-          <path d="M18 8h34l18 18v70H18z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-          <path d="M52 8v18h18M30 42h28M30 53h28M30 64h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-          <path d="M48 80h24m-8-8 8 8-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <p class="question">Bugün aynı ürünü yeniden üretsek kaça mal olur?</p>
+        <p>Stok, sipariş ve nakit verilerini ERP’den alıp tek ekranda topladım. Batel’de ürünün bugünkü maliyetini satış fiyatıyla karşılaştırmak da mümkün.</p>
+        <a class="link" href="#batel">Batel’de nasıl kullanılıyor? ↓</a>
+      </article>
+      <article class="project" id="teklifgonder" aria-labelledby="teklifgonder-title">
+        <svg viewBox="0 0 162 128" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g transform="rotate(-9 85 64)">
+  <path fill="#d8e1f7" d="M34 28h62v85H34z"/>
+  <path fill="#fbf9f1" d="M42 19h63v85H42z"/>
+  <path d="M50 29h21m-21 4h12m-12 10h39M50 50h28m-28 7h23M50 68h46m-46 7h46m-46 7h46m-46 7h46M83 68v21M28 23v-8h10m62 98h15v-10" />
+  <path d="M17 73c-13 10 11 43 39 12s32 15 68-11" stroke-dasharray="3 4"/>
+  <path fill="#fbf9f1" d="m67 49 81-28-35 46-13-12-10 11-2-13Z"/>
+  <path fill="#d8e1f7" d="m88 53 60-32-48 34-10 11Z"/>
+  <path d="M148 21 97 53l-7 13m34-1 15-18m-14 25 7-9M73 12h12m-62 51-9 4"/>
+</g>
         </svg>
-        <span>TeklifGönder</span>
-      </div>
-      <div class="project-info">
         <h3 id="teklifgonder-title">TeklifGönder</h3>
-        <p>
-          İşletmeler için online teklif hazırlama ve takip aracı.
-          Ürün, fiyat ve koşulları bir araya getirip teklifi PDF veya
-          bağlantı olarak paylaşın; müşterinin görüntülemesini ve yanıtını takip edin.
-        </p>
-        <div class="project-tags">
-          <span class="tag">Teklif Yönetimi</span>
-          <span class="tag">Web Uygulaması</span>
-        </div>
-        <div class="project-links">
-          <a href="https://teklifgonder.net" class="project-link">TeklifGönder’i incele →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project-card teklif-card" aria-labelledby="redzone-title">
-      <div class="teklif-card-visual" aria-hidden="true">
-        <svg viewBox="0 0 88 104" fill="none">
-          <path d="M44 14c10 8 19 11 30 13v22c0 19-11 33-30 42-19-9-30-23-30-42V27c11-2 20-5 30-13z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-          <path d="m32 51 8 8 17-18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <p class="question">Teklifi gönderdik. Sonra ne oldu?</p>
+        <p>Teklifi hazırlayıp PDF ya da bağlantı olarak paylaşmak işin ilk kısmı. Müşteri teklifi açtı mı, ne yanıt verdi, sıra kimde? TeklifGönder’le bunları da takip edebiliyorum.</p>
+        <a class="link" href="https://teklifgonder.net">TeklifGönder’e git ↗</a>
+      </article>
+      <article class="project" id="redzone" aria-labelledby="redzone-title">
+        <svg viewBox="0 0 162 128" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g transform="rotate(7 81 63)">
+  <rect x="37" y="19" width="70" height="91" rx="5" fill="#d8e1f7"/>
+  <path fill="#fbf9f1" d="M43 25h58v79H43z"/><path d="M56 30V17h10a6 6 0 0 1 12 0h10v13Z" fill="#fbf9f1"/>
+  <path d="M52 40h8v8h-8zm0 16h8v8h-8zm0 16h8v8h-8zm15-29h24M67 48h13m-13 11h24M67 64h15m-15 11h16M50 42l5 5 10-12M50 58l5 5 10-12M52 92h25"/>
+  <circle cx="103" cy="77" r="22" fill="#fbf9f1"/><circle cx="103" cy="77" r="17"/>
+  <path d="m94 78 6 6 13-15m6 24 4 3m0-5 20 16-6 7-20-17Z" stroke-width="2.8"/>
+  <path d="M117 48l11-11m-4 17 13-5m-28-6 4-11M23 82v18m-6-8h12"/>
+</g>
         </svg>
-        <span>RedZone</span>
-      </div>
-      <div class="project-info">
         <h3 id="redzone-title">RedZone</h3>
-        <p>
-          KOBİ’lerdeki iç denetim ekipleri için geliştirdiğim açık kaynak araç.
-          Denetim bulgularını, risk kayıtlarını ve etik ihbarları tek yerden takip etmeyi sağlıyor.
-        </p>
-        <div class="project-tags">
-          <span class="tag">İç Denetim</span>
-          <span class="tag">Açık Kaynak</span>
-          <span class="tag">Ücretsiz</span>
-        </div>
-        <div class="project-links">
-          <a href="redzone.html" class="project-link">RedZone’u incele →</a>
-        </div>
-      </div>
-    </article>
-
+        <p class="question">Rapora yazdığımız bulgu kapandı mı?</p>
+        <p>Küçük iç denetim ekipleri için açık kaynak bir araç geliştirdim. Her bulgunun bir sorumlusu ve bir tarihi var. Risk kayıtlarıyla etik ihbarlar da aynı yerde.</p>
+        <a class="link" href="redzone.html">RedZone’u incele →</a>
+      </article>
   </div>
 </section>
 
-<!-- ===== REFERENCES ===== -->
-<section id="references">
-  <div class="container">
-    <div class="section-header">
-      <div>
-        <p class="section-label">// iş birlikleri</p>
-        <h2>Referanslar</h2>
-      </div>
-    </div>
-
-    <article id="batel" class="project-card" aria-labelledby="batel-title">
-      <div class="project-info">
-        <h3 id="batel-title">Batel Elektromekanik</h3>
-        <p>Batel için ERP verilerinden yönetim raporları ve ürün bazında maliyet analizi sunan Kokpit’i geliştirdim.</p>
-        <div class="project-links">
-          <a href="#kokpit" class="project-link">Kokpit projesi →</a>
-          <a href="https://batel.com.tr/" class="project-link">Batel’in web sitesi →</a>
-        </div>
-      </div>
-    </article>
-  </div>
+<section id="references" class="wrap reference" aria-labelledby="ref-title">
+  <h2 id="ref-title" class="kicker">Referanslar</h2>
+  <article id="batel">
+    <h3>Batel Elektromekanik</h3>
+    <p>Batel için geliştirdiğim Kokpit’te bir ürünü seçip maliyetin hangi kalemlerden oluştuğuna bakabiliyoruz. Böylece satış fiyatıyla maliyet arasındaki farkı gördüğümüzde, nedenini de aynı ekranda arayabiliyoruz.</p>
+    <div class="actions"><a class="link" href="#kokpit">Kokpit’e dön ↑</a><a class="link" href="https://batel.com.tr/">Batel’in web sitesi ↗</a></div>
+  </article>
 </section>
 
-<!-- ===== BLOG PREVIEW ===== -->
-<section id="blog">
-  <div class="container">
-    <div class="section-header">
-      <div>
-        <p class="section-label">// yazılar</p>
-        <h2>Son Yazılar</h2>
-      </div>
-      <a href="blog.html">Tümünü Gör →</a>
-    </div>
-
-    <div class="blog-grid">
-      <a href="yazi/yapay-zeka-bana-ne-yapti.html" class="blog-card">
-        <div class="blog-meta">
-          <span class="blog-cat">Yapay Zeka</span>
-          <span class="blog-date">2025</span>
-        </div>
-        <h3>YZ Bana Ne Yaptı?</h3>
-        <p>Yapay zekayla kaba bir ilişkimiz var. "Daha iyi yaz", "derin düşün", "daha da derin düşün"... Bir denetçinin YZ kılavuzu değil, itirafı.</p>
-        <span class="read-more">Oku →</span>
+<section id="blog" class="part wrap" aria-labelledby="posts-title">
+  <div class="heading"><h2 id="posts-title">Yazılar</h2><a class="link" href="blog.html">Tüm yazılar →</a></div>
+  <div class="stories">
+      <a class="story" data-cat="tech" href="yazi/pasif-verimlilik.html">
+        <span class="topic">2026 <span>/</span> Yapay zekâ</span>
+        <div><h3>Pasif Verimlilik: YZ’nin Yarattığı Sinsi Baskı</h3><p>Henüz ERP’sini bile etkin kullanamayan bir şirkette, yapay zekâ işimizi elimizden almadan bizi nasıl daha çok çalıştırıyor?</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
       </a>
-
-      <a href="yazi/tiriskadan-isler-uzerine.html" class="blog-card">
-        <div class="blog-meta">
-          <span class="blog-cat">İş Dünyası</span>
-          <span class="blog-date">2025</span>
-        </div>
-        <h3>Tırışkadan İşler Üzerine</h3>
-        <p>Graeber'ın "Bullshit Jobs" kitabından hareketle: ne kadar topluma faydalı iş yapılıyorsa o kadar değersiz, ne kadar faydasızsa o kadar prestijli. Neden?</p>
-        <span class="read-more">Oku →</span>
+      <a class="story" data-cat="tech" href="yazi/yapay-zeka-bana-ne-yapti.html">
+        <span class="topic">2025 <span>/</span> Yapay zekâ</span>
+        <div><h3>YZ Bana Ne Yaptı?</h3><p>“Bulgu yaz”, “daha iyi yaz”, “derin düşün”, “daha da derin düşün”... Yapay zekâyla pek kibar bir ilişkimiz yok.</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
       </a>
-
-      <a href="yazi/ic-denetim-kongresi.html" class="blog-card">
-        <div class="blog-meta">
-          <span class="blog-cat">İç Denetim</span>
-          <span class="blog-date">2025</span>
-        </div>
-        <h3>Lacivert Çiçekler: Denetim Kongresi Üzerine</h3>
-        <p>Her sonbaharda Wyndham'da açan lacivert çiçekler, güzel atıştırmalıklar ve sormak gerekir mi diye düşündüğümüz sorular.</p>
-        <span class="read-more">Oku →</span>
+      <a class="story" data-cat="risk" href="yazi/tiriskadan-isler-uzerine.html">
+        <span class="topic">2025 <span>/</span> İş dünyası</span>
+        <div><h3>Tırışkadan İşler Üzerine</h3><p>David Graeber’dan hareketle: Yaptığımız işin topluma faydasıyla itibarı arasında nasıl bir ilişki var?</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
       </a>
-    </div>
   </div>
 </section>
 
-<!-- ===== CONTACT ===== -->
-<section id="contact">
-  <div class="container">
-    <div class="contact-wrapper">
-      <div class="contact-info">
-        <p class="section-label">// iletişim</p>
-        <h2 style="margin-bottom:16px;">İletişim</h2>
-        <p>
-          Bir sorunuz varsa, RedZone'la ilgili bir geri bildiriminiz varsa
-          ya da sadece konuşmak istiyorsanız yazabilirsiniz.
-        </p>
-      </div>
-
-      <div class="contact-links">
-        <a href="mailto:ozgurakkaya90@gmail.com" class="contact-item">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" stroke-width="1.8">
-              <rect x="2" y="4" width="20" height="16" rx="2"/>
-              <polyline points="2,4 12,13 22,4"/>
-            </svg>
-          </div>
-          <div class="contact-item-text">
-            <strong>E-posta</strong>
-            <span>ozgurakkaya90@gmail.com</span>
-          </div>
-        </a>
-
-        <a href="https://www.linkedin.com/in/ozgurakkaya/" target="_blank" rel="noopener" class="contact-item">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24" stroke-width="1.8">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-              <rect x="2" y="9" width="4" height="12"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-          </div>
-          <div class="contact-item-text">
-            <strong>LinkedIn</strong>
-            <span>linkedin.com/in/ozgurakkaya</span>
-          </div>
-        </a>
-      </div>
-    </div>
+<section id="about" class="part wrap bio" aria-labelledby="bio-title">
+  <div>
+    <h2 id="bio-title">Hakkımda</h2>
+    <p class="lede">Çoğunlukla huysuzlanırım. Bazen üretir, bazen de yazarım.</p>
+    <p>Cemal Süreya’nın öldüğü gün doğdum. Mülkiye’de Uluslararası İlişkiler okudum. Diplomasiden muhasebeye geçişim hızlı oldu. Ernst &amp; Young’da işe başladım, reel sektörde devam ettim.</p>
+    <p>Gıdadan ambalaja, oradan sağlığa uzanan bir iç denetim geçmişim var. Temmuz 2026’dan beri İzmir’de danışmanlık yapıyorum. İşin nasıl yürüdüğünü anlamak için bazen bir üretim kaydının, bazen bir teklifin peşine düşüyorum.</p>
+    <p>Tüm bu süreçte hep Elif vardı. Sonra bir de Bilbo eklendi.</p>
+    <p>Zaman zaman çalışma hayatı ve yapay zekâ üzerine yazıyorum. Denetim literatürü hakkında yazmamaya çalışıyorum. Ama bu sözüme sadık kalacak değilim.</p>
+  </div>
+  <div class="history">
+    <h3 class="kicker">Deneyim</h3>
+    <ol>
+          <li><span class="dates">Tem. 2026 – bugün</span><div><strong>Danışman</strong></div></li>
+          <li><span class="dates">2026</span><div><strong>İç Denetim Müdürü</strong><span>Medical Point Hastaneler Grubu · İzmir</span></div></li>
+          <li><span class="dates">2021 – 2026</span><div><strong>Baş Denetçi</strong><span>Bakioğlu Holding · İzmir</span></div></li>
+          <li><span class="dates">2020 – 2021</span><div><strong>İç Denetim Yöneticisi</strong><span>Fersan / Develey Group · İzmir</span></div></li>
+          <li><span class="dates">2017 – 2020</span><div><strong>SMMM, Bağımsız Danışman</strong><span>SMMM Özgür Akkaya</span></div></li>
+          <li><span class="dates">2014 – 2017</span><div><strong>İç Denetçi</strong><span>Eti Gıda San. ve Tic. A.Ş. · Eskişehir</span></div></li>
+          <li><span class="dates">2012 – 2014</span><div><strong>Vergi Denetçisi</strong><span>Ernst &amp; Young · İstanbul</span></div></li>
+    </ol>
+    <details>
+      <summary>Eğitim, mesleki belge ve çalışma alanları</summary>
+      <ul>
+          <li><span class="dates">2007 – 2012</span><div><strong>Uluslararası İlişkiler</strong><span>Ankara Üniversitesi · SBF</span></div></li>
+          <li><span class="dates">2016</span><div><strong>SMMM Belgesi</strong><span>TÜRMOB · Serbest Muhasebeci Mali Müşavir</span></div></li>
+      </ul>
+      <p>İç denetim, risk yönetimi, iç kontrol, veri analitiği ve süreç madenciliği. Kullandığım araçlar arasında Power BI, Celonis ve SAP de var.</p>
+    </details>
   </div>
 </section>
 
+<section id="contact" class="part wrap contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">İletişim</h2>
+  <div>
+    <p class="lede">Sizin de “Bunu niye böyle yapıyoruz?” dediğiniz bir iş varsa yazın.</p>
+    <div class="actions"><a href="mailto:ozgurakkaya90@gmail.com" class="link">ozgurakkaya90@gmail.com ↗</a><a href="https://www.linkedin.com/in/ozgurakkaya/" class="link">LinkedIn ↗</a></div>
+  </div>
+</section>
 </main>
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <div class="container">
-    <p>© 2026 <strong>Özgür Akkaya</strong></p>
-  </div>
+<footer class="wrap">
+  <p>© 2026 Özgür Akkaya</p>
+  <a href="#top">Başa dön ↑</a>
 </footer>
-
-<script src="js/main.js"></script>
 </body>
 </html>

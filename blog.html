@@ -1,143 +1,85 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog — Özgür Akkaya</title>
-  <meta name="description" content="İç denetim, risk yönetimi ve teknoloji üzerine yazılar." />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yazılar | Özgür Akkaya</title>
+  <meta name="description" content="İç denetim, risk yönetimi ve teknoloji üzerine yazılar.">
+  <link rel="canonical" href="https://www.ozgurakkaya.net/blog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Yazılar | Özgür Akkaya">
+  <meta property="og:description" content="İç denetim, risk yönetimi ve teknoloji üzerine yazılar.">
+  <meta property="og:url" content="https://www.ozgurakkaya.net/blog.html">
+  <meta property="og:image" content="https://www.ozgurakkaya.net/img/avatar.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="icon" href="img/oa.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/news.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/defter.css">
+  <script src="js/defter.js" defer></script>
 </head>
-<body>
-
-<!-- ===== NAV ===== -->
+<body id="top">
+<a href="#main-content" class="skip">İçeriğe geç</a>
 <nav aria-label="Ana gezinme">
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Özgür<span>.</span></a>
-    <button type="button" class="hamburger" id="hamburger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="index.html#about">Hakkımda</a></li>
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand" aria-label="Özgür Akkaya, ana sayfa"><svg viewBox="0 0 77 56" fill="none" aria-hidden="true" class="monogram">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3.75" d="M26 13C14 14 4 25 4 36c0 15 18 13 28-1C44 18 28 5 17 23M23 5l-2 3m12-5-2 3M25 48Q45 31 60 11c-1 10-11 38 2 34l10-5M29 37l37-8"/>
+    <path stroke-width="1.6" d="M10 53q31-8 58-4"/>
+  </g></svg></a>
+    <button type="button" id="menu" aria-controls="navLinks" aria-expanded="false">Menü <span aria-hidden="true">+</span></button>
+    <ul id="navLinks">
       <li><a href="index.html#projects">Projeler</a></li>
-      <li><a href="blog.html" class="active">Blog</a></li>
-      <li><a href="index.html#contact" class="nav-cta">İletişim</a></li>
+      <li><a href="index.html#references">Referanslar</a></li>
+      <li><a href="blog.html" aria-current="page">Yazılar</a></li>
+      <li><a href="index.html#about">Hakkımda</a></li>
+      <li><a href="index.html#contact" class="reach">İletişim <span aria-hidden="true">↗</span></a></li>
     </ul>
   </div>
 </nav>
-
-<!-- ===== BLOG HERO ===== -->
-<div class="blog-hero">
-  <div class="container">
-    <p class="section-label">// yazılar</p>
-    <h1 style="margin-bottom:12px;">Yazı Blogu</h1>
-    <p style="color: var(--gray-500); max-width:480px;">
-      İş dünyası, yapay zeka ve denetim üzerine arada bir yazıyorum.
-      Rehber değil, düşünce.
-    </p>
+<main id="main-content" tabindex="-1">
+<section class="part wrap archive">
+  <h1>Yazılar</h1>
+  <p class="lede">Çalışma hayatı, yapay zekâ ve arada bir de iç denetim.</p>
+  <div class="filters" role="group" aria-label="Konuya göre süz">
+    <button data-cat="all" aria-pressed="true">Tümü</button>
+    <button data-cat="tech" aria-pressed="false">Yapay zekâ</button>
+    <button data-cat="denetim" aria-pressed="false">İç denetim</button>
+    <button data-cat="risk" aria-pressed="false">İş dünyası</button>
   </div>
-</div>
-
-<!-- ===== POST LIST ===== -->
-<section class="blog-list" style="background:var(--white);">
-  <div class="container">
-
-    <!-- Kategori filtresi -->
-    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:40px;">
-      <button class="filter-btn active" data-cat="all" aria-pressed="true">Tümü</button>
-      <button class="filter-btn" data-cat="tech" aria-pressed="false">Yapay Zeka</button>
-      <button class="filter-btn" data-cat="denetim" aria-pressed="false">İç Denetim</button>
-      <button class="filter-btn" data-cat="risk" aria-pressed="false">İş Dünyası</button>
-    </div>
-
-    <!-- YAZILAR -->
-    <div class="blog-post-item" data-cat="tech">
-      <div class="blog-post-date">2025</div>
-      <div>
-        <div class="blog-meta" style="margin-bottom:8px;">
-          <span class="blog-cat">Yapay Zeka</span>
-        </div>
-        <h3 style="margin-bottom:8px;">YZ Bana Ne Yaptı?</h3>
-        <p style="font-size:0.9rem; color:var(--gray-500); margin-bottom:12px;">
-          "Bulgu yaz", "daha iyi yaz", "derin düşün", "daha da derin düşün"... Yapay zekayla kaba bir ilişkimiz var.
-          YZ kaldıracıyla iş çıktılarını artırırken hangi kasları kaybediyoruz?
-          Bir denetçinin YZ kılavuzu değil, itirafı.
-        </p>
-        <a href="yazi/yapay-zeka-bana-ne-yapti.html" class="blog-cat" style="cursor:pointer;">Oku →</a>
-      </div>
-    </div>
-
-    <div class="blog-post-item" data-cat="tech">
-      <div class="blog-post-date">2025</div>
-      <div>
-        <div class="blog-meta" style="margin-bottom:8px;">
-          <span class="blog-cat">Yapay Zeka</span>
-        </div>
-        <h3 style="margin-bottom:8px;">YZ İşimizi Elimizden Alacak mı?</h3>
-        <p style="font-size:0.9rem; color:var(--gray-500); margin-bottom:12px;">
-          "İnşallah alır." — Denetim meşgalesinde nadiren temas ettiğimiz çalışma arkadaşlarının
-          "sizin işi de YZ yapacak" söylemine verdiğim tek cevap bu.
-          Peki gerçekten alacak mı?
-        </p>
-        <a href="yazi/yapay-zeka-uzerine.html" class="blog-cat" style="cursor:pointer;">Oku →</a>
-      </div>
-    </div>
-
-    <div class="blog-post-item" data-cat="tech">
-      <div class="blog-post-date">2026</div>
-      <div>
-        <div class="blog-meta" style="margin-bottom:8px;">
-          <span class="blog-cat">Yapay Zeka</span>
-        </div>
-        <h3 style="margin-bottom:8px;">Pasif Verimlilik: YZ'nin Yarattığı Sinsi Baskı</h3>
-        <p style="font-size:0.9rem; color:var(--gray-500); margin-bottom:12px;">
-          Yapay zeka kaynaklı işten çıkarma korkusu, kurumsal çalışan üzerinde içten gelen,
-          kaygıyla beslenen bir baskı yaratıyor. Bu baskı kimin işine yarıyor?
-        </p>
-        <a href="yazi/pasif-verimlilik.html" class="blog-cat" style="cursor:pointer;">Oku →</a>
-      </div>
-    </div>
-
-    <div class="blog-post-item" data-cat="denetim">
-      <div class="blog-post-date">2025</div>
-      <div>
-        <div class="blog-meta" style="margin-bottom:8px;">
-          <span class="blog-cat">İç Denetim</span>
-        </div>
-        <h3 style="margin-bottom:8px;">Lacivert Çiçekler: Denetim Kongresi Üzerine</h3>
-        <p style="font-size:0.9rem; color:var(--gray-500); margin-bottom:12px;">
-          Her sonbaharda Wyndham Grand'da lacivert çiçekler açar, kongre çiçekleri.
-          Sponsorluk ve eğlenceye kurban gitmiş bir organizasyonun anatomisi.
-        </p>
-        <a href="yazi/ic-denetim-kongresi.html" class="blog-cat" style="cursor:pointer;">Oku →</a>
-      </div>
-    </div>
-
-    <div class="blog-post-item" data-cat="risk">
-      <div class="blog-post-date">2025</div>
-      <div>
-        <div class="blog-meta" style="margin-bottom:8px;">
-          <span class="blog-cat">İş Dünyası</span>
-        </div>
-        <h3 style="margin-bottom:8px;">Tırışkadan İşler Üzerine</h3>
-        <p style="font-size:0.9rem; color:var(--gray-500); margin-bottom:12px;">
-          David Graeber'ın "Bullshit Jobs" kitabından hareketle: ne kadar topluma faydalı iş yapılıyorsa
-          o kadar değersiz, ne kadar faydasızsa o kadar prestijli. Bürokratik feodalizm bugün de yaşıyor.
-        </p>
-        <a href="yazi/tiriskadan-isler-uzerine.html" class="blog-cat" style="cursor:pointer;">Oku →</a>
-      </div>
-    </div>
-
+  <div class="stories">
+      <a class="story" data-cat="tech" href="yazi/pasif-verimlilik.html">
+        <span class="topic">2026 <span>/</span> Yapay zekâ</span>
+        <div><h3>Pasif Verimlilik: YZ’nin Yarattığı Sinsi Baskı</h3><p>Henüz ERP’sini bile etkin kullanamayan bir şirkette, yapay zekâ işimizi elimizden almadan bizi nasıl daha çok çalıştırıyor?</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
+      </a>
+      <a class="story" data-cat="tech" href="yazi/yapay-zeka-bana-ne-yapti.html">
+        <span class="topic">2025 <span>/</span> Yapay zekâ</span>
+        <div><h3>YZ Bana Ne Yaptı?</h3><p>“Bulgu yaz”, “daha iyi yaz”, “derin düşün”, “daha da derin düşün”... Yapay zekâyla pek kibar bir ilişkimiz yok.</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
+      </a>
+      <a class="story" data-cat="risk" href="yazi/tiriskadan-isler-uzerine.html">
+        <span class="topic">2025 <span>/</span> İş dünyası</span>
+        <div><h3>Tırışkadan İşler Üzerine</h3><p>David Graeber’dan hareketle: Yaptığımız işin topluma faydasıyla itibarı arasında nasıl bir ilişki var?</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
+      </a>
+      <a class="story" data-cat="denetim" href="yazi/ic-denetim-kongresi.html">
+        <span class="topic">2025 <span>/</span> İç denetim</span>
+        <div><h3>Lacivert Çiçekler: Denetim Kongresi Üzerine</h3><p>Her sonbaharda Wyndham Grand’da lacivert çiçekler açar, kongre çiçekleri.</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
+      </a>
+      <a class="story" data-cat="tech" href="yazi/yapay-zeka-uzerine.html">
+        <span class="topic">2025 <span>/</span> Yapay zekâ</span>
+        <div><h3>YZ İşimizi Elimizden Alacak mı?</h3><p>“İnşallah alır.” Çalışma arkadaşlarımın “Sizin işi de YZ yapacak” sözüne verdiğim tek cevap bu. Peki gerçekten alacak mı?</p></div>
+        <span class="direction" aria-hidden="true">↗</span>
+      </a>
   </div>
 </section>
-
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <div class="container">
-    <p>© 2026 <strong>Özgür Akkaya</strong></p>
-  </div>
+</main>
+<footer class="wrap">
+  <p>© 2026 Özgür Akkaya</p>
+  <a href="#top">Başa dön ↑</a>
 </footer>
-
-<script src="js/main.js"></script>
 </body>
 </html>

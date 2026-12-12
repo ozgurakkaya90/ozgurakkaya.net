@@ -1,43 +1,51 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yapay Zeka Üzerine — Özgür Akkaya</title>
-  <meta name="description" content="YZ işimizi elimizden alacak mı? Bir denetçinin gözünden yapay zeka, emek ve gelecek." />
-  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="description" content="YZ işimizi elimizden alacak mı? Bir denetçinin gözünden yapay zeka, emek ve gelecek.">
+  <link rel="canonical" href="https://www.ozgurakkaya.net/yazi/yapay-zeka-uzerine.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Yapay Zeka Üzerine — Özgür Akkaya">
+  <meta property="og:description" content="YZ işimizi elimizden alacak mı? Bir denetçinin gözünden yapay zeka, emek ve gelecek.">
+  <meta property="og:url" content="https://www.ozgurakkaya.net/yazi/yapay-zeka-uzerine.html">
+  <meta property="og:image" content="https://www.ozgurakkaya.net/img/avatar.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="icon" href="../img/oa.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/news.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../css/defter.css">
+  <script src="../js/defter.js" defer></script>
 </head>
-<body>
-
+<body id="top">
+<a href="#main-content" class="skip">İçeriğe geç</a>
 <nav aria-label="Ana gezinme">
-  <div class="nav-inner">
-    <a href="../index.html" class="nav-logo">Özgür<span>.</span></a>
-    <button type="button" class="hamburger" id="hamburger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="../index.html#about">Hakkımda</a></li>
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand" aria-label="Özgür Akkaya, ana sayfa"><svg viewBox="0 0 77 56" fill="none" aria-hidden="true" class="monogram">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="3.75" d="M26 13C14 14 4 25 4 36c0 15 18 13 28-1C44 18 28 5 17 23M23 5l-2 3m12-5-2 3M25 48Q45 31 60 11c-1 10-11 38 2 34l10-5M29 37l37-8"/>
+    <path stroke-width="1.6" d="M10 53q31-8 58-4"/>
+  </g></svg></a>
+    <button type="button" id="menu" aria-controls="navLinks" aria-expanded="false">Menü <span aria-hidden="true">+</span></button>
+    <ul id="navLinks">
       <li><a href="../index.html#projects">Projeler</a></li>
-      <li><a href="../blog.html" class="active">Blog</a></li>
-      <li><a href="../index.html#contact" class="nav-cta">İletişim</a></li>
+      <li><a href="../index.html#references">Referanslar</a></li>
+      <li><a href="../blog.html" aria-current="location">Yazılar</a></li>
+      <li><a href="../index.html#about">Hakkımda</a></li>
+      <li><a href="../index.html#contact" class="reach">İletişim <span aria-hidden="true">↗</span></a></li>
     </ul>
   </div>
 </nav>
-
-<div class="article-hero">
-  <div class="container">
-    <a href="../blog.html" class="article-back">← Blog'a Dön</a>
-    <div class="blog-meta" style="margin-bottom:14px;">
-      <span class="blog-cat">Yapay Zeka</span>
-    </div>
+<main id="main-content" tabindex="-1">
+<article class="essay wrap">
+  <header>
+    <a class="link" href="../blog.html">← Tüm yazılar</a>
     <h1>YZ İşimizi Elimizden Alacak mı?</h1>
-    <div class="article-meta">
-      <span>2025</span>
-    </div>
-  </div>
-</div>
-
-<div class="article-content">
+    <p class="topic">2025 <span>/</span> Yapay zekâ</p>
+  </header>
+  <div class="article-content">
   <p>Bir süredir Yapay Zeka (YZ) hakkında uzun uzun konuşma isteği duyuyorum. Ancak bu konuşmalar çoğu zaman "adamlar şunu da yapmış, adamlar bunu da yapmış" ile "YZ işimizi elimizden alacak" arasında gidip geliyor. Doyasıya konuşamadığım bu konudaki düşüncelerimi artık yazayım dedim. LinkedIn'de usulen kurduğumuz bağlantılar dışında gerçek hayatta beni tanıyanlar pek de bu "platformların adamı" olmadığımı iyi bilirler. Ama YZ ile ilgili de konuşacak başkaca bir sosyal platforma da sahip değilim.</p>
 
   <p>Denetim meşgalemizde nadiren temas ettiğimiz çalışma arkadaşlarımızın sohbet olsun diye çocuksu bir heyecanla "sizin işi de yakında YZ yapacak" söylemine istisnasız verdiğim tek cevap: "inşallah alır." oluyor. Ve inşallah sadece denetim işini değil insan evladının yapmak zorunda kaldığı tüm işleri bir şekilde yapay zekalı yazılımlar ve robotlara tez zamanda bırakırız.</p>
@@ -54,13 +62,12 @@
 
   <p>Şu gerçeği net bir şekilde ifade etmek gerek; refahınızı sizden alan YZ olmayacak, dün olduğu gibi bugün de devlet desteği ile sermaye olacak. Bu sebeple önce devletin dönüşümü, sonrasında refahın adil paylaşımı benim görebildiğim tek seçenek. Erich Fromm'un mealen söylediğini bu vesileyle tekrar edeyim; sağlıklı bir ekonomi için sağlıksız bir toplum gerekiyor. Az tüketin.</p>
 </div>
-
-<footer>
-  <div class="container">
-    <p>© 2026 <strong>Özgür Akkaya</strong></p>
-  </div>
+  <a class="link" href="../blog.html">← Tüm yazılar</a>
+</article>
+</main>
+<footer class="wrap">
+  <p>© 2026 Özgür Akkaya</p>
+  <a href="#top">Başa dön ↑</a>
 </footer>
-
-<script src="../js/main.js"></script>
 </body>
 </html>
